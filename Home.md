@@ -109,9 +109,9 @@ See our Troubleshooting Guide for detailed solutions.
 ## Additional Resources
 
 - Workshop Materials
-- Git Cheat Sheet
+- ![Git Cheat Sheet](./CheatSheet.md)
 - [Pro Git Book](https://git-scm.com/book)
-- [GitHub Learning Lab](https://lab.github.com/)
+- [GitHub Skills](https://skills.github.com/quickstart)
 
 ## Get Help
 
