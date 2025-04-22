@@ -109,7 +109,7 @@ See our Troubleshooting Guide for detailed solutions.
 ## Additional Resources
 
 - Workshop Materials
-- ![Git Cheat Sheet](./CheatSheet.md)
+- [Git Cheat Sheet](https://github.com/radmanesh/git-workshop-demo-2025/blob/main/CheatSheet.md)
 - [Pro Git Book](https://git-scm.com/book)
 - [GitHub Skills](https://skills.github.com/quickstart)
 
